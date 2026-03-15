@@ -1,156 +1,106 @@
 {
-    "version": "1.0.0",
-    "last_updated": "07-03-2026",
+    "version": "1.0.1",
+    "last_updated": "15-03-2026",
     "prompts": [
-        {
-            "id": 1,
-            "left": "Addictive",
-            "right": "Boring"
-        },
-        {
-            "id": 2,
-            "left": "Cold",
-            "right": "Hot"
-        },
-        {
-            "id": 3,
-            "left": "Weird",
-            "right": "Normal"
-        },
-        {
-            "id": 4,
-            "left": "Colorful",
-            "right": "Colorless"
-        },
-        {
-            "id": 5,
-            "left": "Expensive",
-            "right": "Cheap"
-        },
-        {
-            "id": 6,
-            "left": "Good pet",
-            "right": "Bad pet"
-        },
-        {
-            "id": 7,
-            "left": "Impressive skill",
-            "right": "Useless skill"
-        },
-        {
-            "id": 8,
-            "left": "Overrated",
-            "right": "Underrated"
-        },
-        {
-            "id": 9,
-            "left": "Useful in an emergency",
-            "right": "Useless in an emergency"
-        },
-        {
-            "id": 10,
-            "left": "Smells good",
-            "right": "Smells bad"
-        },
-        {
-            "id": 11,
-            "left": "Stressful",
-            "right": "Relaxing"
-        },
-        {
-            "id": 12,
-            "left": "Mainstream",
-            "right": "Niche"
-        },
-        {
-            "id": 13,
-            "left": "Historical",
-            "right": "Futuristic"
-        },
-        {
-            "id": 14,
-            "left": "Hard to spell",
-            "right": "Easy to spell"
-        },
-        {
-            "id": 15,
-            "left": "Fictional",
-            "right": "Real"
-        },
-        {
-            "id": 16,
-            "left": "High maintenance",
-            "right": "Low maintenance"
-        },
-        {
-            "id": 17,
-            "left": "Unhealthy",
-            "right": "Healthy"
-        },
-        {
-            "id": 18,
-            "left": "For adults",
-            "right": "For kids"
-        },
-        {
-            "id": 19,
-            "left": "Art",
-            "right": "Not art"
-        },
-        {
-            "id": 20,
-            "left": "Dangerous",
-            "right": "Safe"
-        },
-        {
-            "id": 21,
-            "left": "Guilty pleasure",
-            "right": "Proud to like"
-        },
-        {
-            "id": 22,
-            "left": "Temporary",
-            "right": "Permanent"
-        },
-        {
-            "id": 23,
-            "left": "Round",
-            "right": "Pointy"
-        },
-        {
-            "id": 24,
-            "left": "Fad",
-            "right": "Classic"
-        },
-        {
-            "id": 25,
-            "left": "Controversial",
-            "right": "Uncontroversial"
-        },
-        {
-            "id": 26,
-            "left": "Messy",
-            "right": "Clean"
-        },
-        {
-            "id": 27,
-            "left": "Heavy",
-            "right": "Light"
-        },
-        {
-            "id": 28,
-            "left": "Tastes good cold",
-            "right": "Tastes bad cold"
-        },
-        {
-            "id": 29,
-            "left": "Quiet",
-            "right": "Loud"
-        },
-        {
-            "id": 30,
-            "left": "Easy to find",
-            "right": "Hard to find"
-        }
+        { "id": 1, "left": "Addictive", "right": "Boring" },
+        { "id": 2, "left": "Cold", "right": "Hot" },
+        { "id": 3, "left": "Weird", "right": "Normal" },
+        { "id": 4, "left": "Colorful", "right": "Colorless" },
+        { "id": 5, "left": "Expensive", "right": "Cheap" },
+        { "id": 6, "left": "Good pet", "right": "Bad pet" },
+        { "id": 7, "left": "Impressive skill", "right": "Useless skill" },
+        { "id": 8, "left": "Overrated", "right": "Underrated" },
+        { "id": 9, "left": "Useful in an emergency", "right": "Useless in an emergency" },
+        { "id": 10, "left": "Smells good", "right": "Smells bad" },
+        { "id": 11, "left": "Stressful", "right": "Relaxing" },
+        { "id": 12, "left": "Mainstream", "right": "Niche" },
+        { "id": 13, "left": "Historical", "right": "Futuristic" },
+        { "id": 14, "left": "Hard to spell", "right": "Easy to spell" },
+        { "id": 15, "left": "Fictional", "right": "Real" },
+        { "id": 16, "left": "High maintenance", "right": "Low maintenance" },
+        { "id": 17, "left": "Unhealthy", "right": "Healthy" },
+        { "id": 18, "left": "For adults", "right": "For kids" },
+        { "id": 19, "left": "Art", "right": "Not art" },
+        { "id": 20, "left": "Dangerous", "right": "Safe" },
+        { "id": 21, "left": "Guilty pleasure", "right": "Proud to like" },
+        { "id": 22, "left": "Temporary", "right": "Permanent" },
+        { "id": 23, "left": "Round", "right": "Pointy" },
+        { "id": 24, "left": "Fad", "right": "Classic" },
+        { "id": 25, "left": "Controversial", "right": "Uncontroversial" },
+        { "id": 26, "left": "Messy", "right": "Clean" },
+        { "id": 27, "left": "Heavy", "right": "Light" },
+        { "id": 28, "left": "Tastes good cold", "right": "Tastes bad cold" },
+        { "id": 29, "left": "Quiet", "right": "Loud" },
+        { "id": 30, "left": "Easy to find", "right": "Hard to find" },
+        { "id": 31, "left": "Soft", "right": "Hard" },
+        { "id": 32, "left": "Fast", "right": "Slow" },
+        { "id": 33, "left": "Natural", "right": "Artificial" },
+        { "id": 34, "left": "Spicy", "right": "Bland" },
+        { "id": 35, "left": "Modern", "right": "Traditional" },
+        { "id": 36, "left": "Smart", "right": "Stupid" },
+        { "id": 37, "left": "Elegant", "right": "Tacky" },
+        { "id": 38, "left": "Flexible", "right": "Rigid" },
+        { "id": 39, "left": "Optimistic", "right": "Pessimistic" },
+        { "id": 40, "left": "Essential", "right": "Luxury" },
+        { "id": 41, "left": "Fragile", "right": "Durable" },
+        { "id": 42, "left": "Ethical", "right": "Unethical" },
+        { "id": 43, "left": "Common", "right": "Rare" },
+        { "id": 44, "left": "Public", "right": "Private" },
+        { "id": 45, "left": "Organized", "right": "Chaotic" },
+        { "id": 46, "left": "Brave", "right": "Cowardly" },
+        { "id": 47, "left": "Simple", "right": "Complex" },
+        { "id": 48, "left": "Social", "right": "Solitary" },
+        { "id": 49, "left": "Visible", "right": "Hidden" },
+        { "id": 50, "left": "Sweet", "right": "Salty" },
+        { "id": 51, "left": "Old fashioned", "right": "Trendy" },
+        { "id": 52, "left": "Peaceful", "right": "Violent" },
+        { "id": 53, "left": "Lucky", "right": "Unlucky" },
+        { "id": 54, "left": "Logical", "right": "Emotional" },
+        { "id": 55, "left": "Productive", "right": "Lazy" },
+        { "id": 56, "left": "Shiny", "right": "Dull" },
+        { "id": 57, "left": "Legal", "right": "Illegal" },
+        { "id": 58, "left": "Unique", "right": "Generic" },
+        { "id": 59, "left": "Useless", "right": "Handy" },
+        { "id": 60, "left": "Smooth", "right": "Rough" },
+        { "id": 61, "left": "Famous", "right": "Obscure" },
+        { "id": 62, "left": "Scary", "right": "Funny" },
+        { "id": 63, "left": "Humble", "right": "Arrogant" },
+        { "id": 64, "left": "Wet", "right": "Dry" },
+        { "id": 65, "left": "Talent", "right": "Hard work" },
+        { "id": 66, "left": "Digital", "right": "Analog" },
+        { "id": 67, "left": "Waste of time", "right": "Time well spent" },
+        { "id": 68, "left": "Professional", "right": "Amateur" },
+        { "id": 69, "left": "Polite", "right": "Rude" },
+        { "id": 70, "left": "Small", "right": "Gigantic" },
+        { "id": 71, "left": "Cheap thrill", "right": "Life-changing" },
+        { "id": 72, "left": "Deep", "right": "Shallow" },
+        { "id": 73, "left": "Reliable", "right": "Unreliable" },
+        { "id": 74, "left": "Tastes like chicken", "right": "Unique flavor" },
+        { "id": 75, "left": "Vibrant", "right": "Muted" },
+        { "id": 76, "left": "Cozy", "right": "Spacious" },
+        { "id": 77, "left": "Moral", "right": "Immoral" },
+        { "id": 78, "left": "Original", "right": "Copy" },
+        { "id": 79, "left": "Spontaneous", "right": "Planned" },
+        { "id": 80, "left": "Harmless", "right": "Deadly" },
+        { "id": 81, "left": "Tough", "right": "Sensitive" },
+        { "id": 82, "left": "Valuable", "right": "Worthless" },
+        { "id": 83, "left": "Calm", "right": "Energetic" },
+        { "id": 84, "left": "True", "right": "False" },
+        { "id": 85, "left": "Wild", "right": "Domesticated" },
+        { "id": 86, "left": "Meaningful", "right": "Meaningless" },
+        { "id": 87, "left": "High tech", "right": "Low tech" },
+        { "id": 88, "left": "Sturdy", "right": "Flimsy" },
+        { "id": 89, "left": "Active", "right": "Passive" },
+        { "id": 90, "left": "Introverted", "right": "Extroverted" },
+        { "id": 91, "left": "Obvious", "right": "Subtle" },
+        { "id": 92, "left": "Rich", "right": "Poor" },
+        { "id": 93, "left": "Direct", "right": "Vague" },
+        { "id": 94, "left": "Old", "right": "New" },
+        { "id": 95, "left": "Bitter", "right": "Sour" },
+        { "id": 96, "left": "Global", "right": "Local" },
+        { "id": 97, "left": "Innocent", "right": "Corrupt" },
+        { "id": 98, "left": "Stable", "right": "Volatile" },
+        { "id": 99, "left": "Mature", "right": "Immature" },
+        { "id": 100, "left": "Win", "right": "Loss" }
     ]
 }
